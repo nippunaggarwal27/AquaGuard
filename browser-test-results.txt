@@ -1,0 +1,20 @@
+Offline Chromium DOM checks using in-memory localStorage stub; actual reload persistence and download click not tested due browser policy.
+PASS scenario Normal
+PASS scenario Caution
+PASS scenario Warning
+PASS scenario Critical
+PASS rising trend reason
+PASS acknowledgement
+PASS status filter
+PASS CSV generation
+PASS storage write (in-memory stub)
+PASS parameter chart
+PASS well isolation
+PASS manual provenance
+PASS source isolation
+PASS auto start and stop
+PASS scoped clear
+PASS clear preserves manual data
+PASS mobile viewport no page overflow
+PASS no JS runtime errors
+18 browser checks passed.

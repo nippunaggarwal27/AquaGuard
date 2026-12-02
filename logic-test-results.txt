@@ -1,0 +1,17 @@
+PASS TDS 250 -> Normal
+PASS TDS 450 -> Caution
+PASS TDS 550 -> Warning
+PASS TDS 750 -> Critical
+PASS rising trend below caution band
+PASS flat trend stays normal
+PASS pH deviation
+PASS turbidity warning
+PASS temperature caution
+PASS highest severity wins
+PASS invalid pH
+PASS NaN rejected
+PASS negative TDS rejected
+PASS well isolation
+PASS source isolation
+PASS CSV includes provenance and status
+16 logic tests passed.

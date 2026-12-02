@@ -1,0 +1,8 @@
+time,well,source,ph,tds,turbidity,temp,status,reasons,acknowledged
+"2026-12-02T12:50:42.698Z","Well A","Simulated","7.2","250","1","25","Normal","Within illustrative ranges","false"
+"2026-12-02T12:50:42.908Z","Well A","Simulated","7.2","450","1","25","Caution","TDS: Caution","false"
+"2026-12-02T12:50:43.026Z","Well A","Simulated","7.2","550","1","25","Warning","TDS: Warning; Rising TDS trend (3 readings)","false"
+"2026-12-02T12:50:43.142Z","Well A","Simulated","7.2","750","8","25","Critical","TDS: Critical; Turbidity: Critical; Rising TDS trend (3 readings)","false"
+"2026-12-02T12:50:43.260Z","Well A","Simulated","7.2","350","1","25","Normal","Within illustrative ranges","false"
+"2026-12-02T12:50:43.261Z","Well A","Simulated","7.2","385","1","25","Normal","Within illustrative ranges","false"
+"2026-12-02T12:50:43.262Z","Well A","Simulated","7.2","420","1","25","Caution","TDS: Caution; Rising TDS trend (3 readings)","true"
